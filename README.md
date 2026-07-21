@@ -10,5 +10,5 @@ Canada allows encryption on amateur radio if it is declared publically. (yes, th
 
 | ID | Encryption | Key |
 |----|------------|------------------------------------------------------------------|
-| 001 | AES-256 | - [key](keys/001-aes256-key.hex)|
+| 001 | AES-256 | [Link to key](keys/001-aes256-key.hex)|
 
