@@ -1,6 +1,6 @@
 ## ve4mdt - Mark Topham
 
-Amateur Radio callsign: ve4mdt
+Amateur Radio callsign: ve4mdt (email: ve4mdt at gmail.com)
 
 
 Declaration of encryption key:
